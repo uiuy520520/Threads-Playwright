@@ -1,0 +1,28 @@
+{
+  "timezone": "Asia/Taipei",
+  "dry_run": true,
+  "public_actions_require_approval": true,
+  "skip_ads": true,
+  "weights": {
+    "relevance": 25,
+    "audience": 20,
+    "velocity": 20,
+    "conversation": 15,
+    "freshness": 10,
+    "originality": 10
+  },
+  "snapshots_hours": [
+    0.5,
+    1,
+    6,
+    24,
+    72,
+    168,
+    720
+  ],
+  "schedule": {
+    "daily": "08:00",
+    "weekly": "Monday 09:00"
+  },
+  "min_exploratory_posts_per_arm": 10
+}

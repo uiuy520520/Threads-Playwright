@@ -1,0 +1,31 @@
+{
+  "patrol": [
+    {
+      "ad_status": "organic",
+      "relevance": 80,
+      "audience": 80,
+      "velocity": 80,
+      "conversation": 80,
+      "freshness": 80,
+      "originality": 80
+    },
+    {
+      "ad_status": "paid_ad"
+    },
+    {
+      "ad_status": "unknown"
+    }
+  ],
+  "metrics": [
+    {
+      "views": 5000,
+      "likes": 180,
+      "replies": 35,
+      "reposts": 20,
+      "quotes": 5
+    },
+    {
+      "views": 0
+    }
+  ]
+}

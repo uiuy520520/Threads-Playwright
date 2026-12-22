@@ -1,0 +1,25 @@
+{
+  "mode": "dry_run",
+  "patrol": [
+    {
+      "status": "scored",
+      "score": 80.0
+    },
+    {
+      "status": "excluded",
+      "score": null
+    },
+    {
+      "status": "review",
+      "score": null
+    }
+  ],
+  "metrics": [
+    {
+      "engagement_rate_pct": 4.8
+    },
+    {
+      "engagement_rate_pct": null
+    }
+  ]
+}
